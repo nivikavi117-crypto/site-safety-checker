@@ -11,7 +11,7 @@ import pandas as pd
 from fpdf import FPDF
 
 BASE = Path(__file__).resolve().parent
-MODELS, VIOLATIONS, REPORTS = BASE / "models", BASE / "violations", BASE / "reports"
+MODELS, VIOLATIONS, REPORTS = BASE, BASE / "violations", BASE / "reports"
 for folder in (MODELS, VIOLATIONS, REPORTS):
     folder.mkdir(exist_ok=True)
 
